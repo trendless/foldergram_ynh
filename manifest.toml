@@ -7,7 +7,7 @@ name = "Foldergram"
 description.en = "Self-hosted folder-based Instagram-style photo and video gallery app"
 description.fr = "Application de galerie photo et vidéo auto-hébergée, organisée par dossiers et inspirée d'Instagram"
 
-version = "1.3.1~ynh1"
+version = "1.4.2~ynh1"
 
 maintainers = ["DeMiro5001"]
 
@@ -44,8 +44,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/foldergram/foldergram/archive/refs/tags/v1.3.1.tar.gz"
-    sha256 = "2a26791a3c9449feedb149a7c55afd7b5a42d2037d404b45900da1a797e6e2ea"
+    url = "https://github.com/foldergram/foldergram/archive/refs/tags/v1.4.2.tar.gz"
+    sha256 = "f0ec97e5f64651bf8414cab6895ab479c2c860a9ac833402ebcf7df7ff517bab"
 
     autoupdate.strategy = "latest_github_tag"
 
